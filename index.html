@@ -46,14 +46,26 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 </section>
 <section>
 <h2>Skills</h2>
-<h3>Analytics Tools</h3>
+<h3>Analytics &amp; Data Engineering Tools</h3>
 <ul class="chips">
-<li>Excel</li>
-<li>Python</li>
 <li>R</li>
+<li>Python</li>
 <li>SQL</li>
-<li>Data Visualization</li>
+<li>Excel</li>
+<li>Tableau</li>
+<li>Power BI</li>
+<li>Git &amp; GitHub</li>
 <li>PowerPoint</li>
+</ul>
+<h3>Data Acquisition &amp; Business Intelligence</h3>
+<ul class="chips">
+<li>Web Scraping</li>
+<li>REST API Integration</li>
+<li>Structured LLM Extraction</li>
+<li>Business Statistics</li>
+<li>Applied Regression Analysis</li>
+<li>Data Mining &amp; K-means Clustering</li>
+<li>Database Systems and Data Warehousing</li>
 </ul>
 <h3>Finance</h3>
 <ul class="chips">
@@ -62,13 +74,6 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <li>Equity Analysis</li>
 <li>Valuation</li>
 <li>Market Research</li>
-</ul>
-<h3>Business Analytics</h3>
-<ul class="chips">
-<li>Business Statistics</li>
-<li>Applied Regression Analysis</li>
-<li>Data Mining</li>
-<li>Database Systems and Data Warehousing</li>
 </ul>
 <h3>Client and Team Work</h3>
 <ul class="chips">
@@ -81,6 +86,16 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 </section>
 <section>
 <h2>Projects</h2>
+<article>
+<h3>ISA 401 Business Intelligence Project: Age, Injury, and Adaptation on the PGA Tour</h3>
+<p><strong>The Question:</strong> My team investigated how PGA Tour players’ driving distance, accuracy, and strokes gained evolve with age, whether players trade distance for accuracy following major injuries or missed seasons (using Tiger Woods’s 2017 spinal fusion as a featured case study), and how players cluster into distinct playing styles.</p>
+<p><strong>What I Built:</strong> I built the end-to-end reproducible R data pipeline (<code>01_acquire.Rmd</code> through <code>04_validate.Rmd</code>) and Tableau Storyboard. Using <code>httr2</code> and <code>jsonlite</code>, I pulled multi-season PGA Tour performance metrics (driving distance, driving accuracy, and strokes gained) via API; used <code>rvest</code> and <code>robotstxt</code> to scrape player biographical data and tournament starts; and used a structured JSON schema to extract injury dates, body parts, surgical interventions, and recovery timelines from unstructured medical reports. I then cleaned and merged the sources in <code>tidyverse</code>, ran <code>k-means</code> clustering to classify playing styles, generated a data validation table, and built an interactive four-point Tableau Storyboard.</p>
+<p><strong>What We Found:</strong> Across the PGA Tour, driving distance peaks earlier in a player’s career before declining with age, while driving accuracy stabilizes or improves as players adjust their off-the-tee strategy. Following major injuries, players exhibit measurable shifts in distance-versus-accuracy trade-offs—illustrated clearly by Tiger Woods’s post-2017 spinal fusion trajectory—allowing veteran and recovering players to remain competitive across distinct power, precision, and balanced style clusters.</p>
+<p class="meta">
+<a href="https://github.com/thurmanschreel/Age-Injury-and-Adaptation-on-the-PGA-Tour" target="_blank" rel="noopener">Team GitHub Repository</a> &middot; 
+<a href="https://app.powerbi.com/links/-qML4vuDuk?ctid=4605e262-b447-4aaa-aea7-f70112a6dda8&pbi_source=linkShare" target="_blank" rel="noopener">Interactive Dashboard</a>
+</p>
+</article>
 <article>
 <h3>ISA 345 Database Systems Project</h3>
 <p>This project represents my work in database systems and data warehousing through ISA 345. My team and I created a hyptohetical data warehouse for a coffee chain to store order information, menus, locations, and more.</p>
@@ -103,6 +118,8 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <li>
 <strong>ISA 391 - Applied Regression Analysis in Business</strong>: Learned how to use regression to analyze relationships and answer business questions.</li>
 <li>
+<strong>ISA 401 - Business Intelligence and Data Visualization</strong>: Built end-to-end data pipelines in R (APIs, web scraping) and interactive dashboards in Tableau and Power BI.</li>
+</li>
 <strong>ISA 491 - Introduction to Data Mining in Business</strong>: Built on my analytics background by exploring data mining methods and their applications in business.</li>
 </ul>
 </section>
